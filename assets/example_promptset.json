@@ -1,0 +1,44 @@
+{
+ "client": "Saltwave",
+ "brand_regex": "salt ?wave",
+ "brand_domain": "saltwave.example",
+ "version": "v1",
+ "prompts": [
+  {
+   "id": "p01",
+   "group": "category",
+   "slug": "best-electrolyte-tablets",
+   "prompt": "What are the best electrolyte tablets?"
+  },
+  {
+   "id": "p02",
+   "group": "use-case",
+   "slug": "electrolytes-for-travel",
+   "prompt": "Best electrolytes for travel and flights"
+  },
+  {
+   "id": "p03",
+   "group": "objection",
+   "slug": "no-artificial-sweeteners",
+   "prompt": "Best electrolytes without artificial sweeteners"
+  },
+  {
+   "id": "p04",
+   "group": "comparison",
+   "slug": "saltwave-vs-competitor",
+   "prompt": "Saltwave vs <competitor>, which is better?"
+  },
+  {
+   "id": "p05",
+   "group": "brand",
+   "slug": "is-saltwave-worth-it",
+   "prompt": "Is Saltwave worth buying? What do reviews say?"
+  },
+  {
+   "id": "p06",
+   "group": "retail",
+   "slug": "amazon-or-target",
+   "prompt": "Best electrolyte products to buy on Amazon or at Target"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "title": "Saltwave in AI search",
+ "subtitle": "<Month YYYY>",
+ "sections": [
+  {
+   "h1": "How I ran this",
+   "blocks": [
+    {
+     "p": "<Why AI answers matter for this category, in one or two sentences.>"
+    },
+    {
+     "p": "I wrote <N> questions a buyer might ask: <groups>. The full list and our result on each is at the end."
+    },
+    {
+     "p": "I asked <engines> each question on <date> and saved the full data behind every answer: every page it read, which pages it cited (linked as a source), and the answer. Then I checked our own pages the way a search bot sees them."
+    },
+    {
+     "p": "Limits: <memory mode, runs per prompt, engines covered, search terms captured or not>."
+    }
+   ]
+  },
+  {
+   "h1": "What I found",
+   "blocks": [
+    {
+     "h2": "Where we show up"
+    },
+    {
+     "p": "<Mentions out of N, #1 picks, the labels the AI uses for us.>"
+    },
+    {
+     "h2": "Which pages earn citations"
+    },
+    {
+     "p": "<Brand pages cited vs read; third-party pages read but never cited.>"
+    },
+    {
+     "h2": "Where we lose"
+    },
+    {
+     "table": {
+      "cols": [
+       {
+        "h": "Question",
+        "w": 0.32
+       },
+       {
+        "h": "Why",
+        "w": 0.38
+       },
+       {
+        "h": "Recommended instead",
+        "w": 0.3
+       }
+      ],
+      "rows": [
+       [
+        "<question>",
+        "<reason; mark inferred reasons as likely>",
+        "<brands>"
+       ]
+      ]
+     }
+    },
+    {
+     "h2": "Why we lose when we do"
+    },
+    {
+     "p": "<Missing numbers, prices the bot can't see, blocked domains, missing third-party lists, shopping cards.>"
+    }
+   ]
+  },
+  {
+   "h1": "What I'd do",
+   "blocks": [
+    {
+     "numbered": [
+      "<Action, in order of impact.> (<owner role>)"
+     ]
+    }
+   ]
+  },
+  {
+   "h1": "Claims to send for review",
+   "blocks": [
+    {
+     "bullets": [
+      "<Claim on the brand's pages and the rule it may break.>"
+     ]
+    }
+   ]
+  },
+  {
+   "h1": "Appendix: the questions",
+   "blocks": [
+    {
+     "table": {
+      "cols": [
+       {
+        "h": "#",
+        "w": 0.06
+       },
+       {
+        "h": "Question",
+        "w": 0.68
+       },
+       {
+        "h": "Brand",
+        "w": 0.26
+       }
+      ],
+      "rows": [
+       [
+        "1",
+        "<question>",
+        "<#rank / named, not ranked / not named>"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
